@@ -5,7 +5,7 @@
     <img src="./assets/hero.svg" alt="Abdullah Bin Asim — AI Cloud Engineer & Full-Stack Developer. Open to work. Lahore, Pakistan." />
   </picture>
 
-  <h3>AI Cloud Engineer @ Experts Cloud · Founder @ DevRox</h3>
+  <h3>AI Cloud Engineer @ Experts Cloud · Founder & CTO @ DevRox</h3>
   <p><b>AWS Certified Generative AI Developer – Professional</b> · <b>Claude Certified Architect</b><br/>
   I build production GenAI systems on AWS Bedrock, AI agents, and automation pipelines (n8n · Make · GoHighLevel) — plus the full-stack products around them.</p>
 
@@ -14,6 +14,8 @@
     <a href="https://thedevrox.com"><img src="https://img.shields.io/badge/DevRox-Agency-7C3AED?style=for-the-badge&logo=rocket&logoColor=white" alt="DevRox" /></a>
     <a href="https://github.com/abdullahasim1"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
     <a href="https://abdullah-asim-dev.vercel.app"><img src="https://img.shields.io/badge/Portfolio-38BDF8?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+    <a href="https://daily.dev/abdullahasim1"><img src="https://img.shields.io/badge/daily.dev-CE3DF3?style=for-the-badge&logo=dailydotdev&logoColor=white" alt="daily.dev" /></a>
+    <a href="mailto:abdullah.gc.18@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
     <br/>
     <img src="https://komarev.com/ghpvc/?username=abdullahasim1&style=for-the-badge&color=38BDF8&label=PROFILE+VIEWS" alt="Profile views" />
     <img src="https://img.shields.io/github/followers/abdullahasim1?style=for-the-badge&logo=github&label=Followers&color=8B949E" alt="GitHub followers" />
@@ -73,6 +75,7 @@ Verify: [Credly](https://www.credly.com/users/abdullah-bin-asim.ed30d504) · [Ac
 - **Noor Quran App** — Quran, prayer & AI tafsir app; release APK in progress
 - **Stonic-AI** — autonomous desktop AI command center (Python, 40k+ LOC) with human-gated safety design
 - **AI content pipelines** — n8n auto-publishing systems with LLM strategy → writing → editorial review stages
+- **RoxCode** — a Cursor-style AI IDE I'm building extension-first (VS Code extension MVP: AI chat sidebar, Ctrl+K inline edit, bring-your-own-key multi-model support)
 
 ---
 
@@ -250,6 +253,14 @@ Verify: [Credly](https://www.credly.com/users/abdullah-bin-asim.ed30d504) · [Ac
 ---
 
 ### ✍️ Writing
+
+I write daily on [daily.dev](https://daily.dev/abdullahasim1) about AWS, Claude, automation and full-stack development — 21 articles so far. Latest:
+
+- [Node.js Error Handling Best Practices: How I Stop APIs From Crashing in Production](https://daily.dev/posts/node-js-error-handling-best-practices-how-i-stop-apis-from-crashing-in-production-aerenoep8)
+- [Claude Code Subagents: How I Run Parallel Tasks Without Chaos](https://daily.dev/posts/claude-code-subagents-how-i-run-parallel-tasks-without-chaos-rmusdtwqu)
+- [AWS EventBridge: How I Build Event-Driven Serverless Apps Without Tight Coupling](https://daily.dev/posts/aws-eventbridge-how-i-build-event-driven-serverless-apps-without-tight-coupling-3dk0nczl6)
+- [GoHighLevel Workflows: How I Build Automations That Don't Double-Message Leads](https://daily.dev/posts/gohighlevel-workflows-how-i-build-automations-that-don-t-double-message-leads-8dfgph5gx)
+- [React useEffect Mistakes That Cause Infinite Loops (and How I Fix Them)](https://daily.dev/posts/react-useeffect-mistakes-that-cause-infinite-loops-and-how-i-fix-them--3ueag35hu)
 
 - **"The 4-File System That Makes Claude Code 10× Smarter"** — published on daily.dev; the file system I use to give Claude Code persistent project memory
 - More articles & project write-ups on my [portfolio blog →](https://abdullah-asim-dev.vercel.app)
