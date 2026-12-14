@@ -6,6 +6,10 @@
   </picture>
 
   <h3>AI Cloud Engineer @ Experts Cloud · Founder & CTO @ DevRox</h3>
+
+  <p align="center">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=38BDF8&center=true&vCenter=true&width=620&lines=AI+Cloud+Engineer+%40+Experts+Cloud;Founder+%26+CTO+%40+DevRox;AWS+GenAI+Developer+%E2%80%93+Professional;Building+AI+agents+%26+automation" alt="Typing animation: AI Cloud Engineer, Founder and CTO, AWS GenAI Developer, building AI agents and automation" />
+  </p>
   <p><b>AWS Certified Generative AI Developer – Professional</b> · <b>Claude Certified Architect</b><br/>
   I build production GenAI systems on AWS Bedrock, AI agents, and automation pipelines (n8n · Make · GoHighLevel) — plus the full-stack products around them.</p>
 
@@ -21,6 +25,13 @@
     <img src="https://img.shields.io/github/followers/abdullahasim1?style=for-the-badge&logo=github&label=Followers&color=8B949E" alt="GitHub followers" />
   </p>
 
+</div>
+
+<div align="center">
+  <img src="https://img.shields.io/badge/AWS_GenAI_Pro-Early_Adopter_(first_5%2C000)-FF9900?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS GenAI Pro Early Adopter, first 5,000 worldwide" />
+  <img src="https://img.shields.io/badge/daily.dev-21_articles-CE3DF3?style=flat-square&logo=dailydotdev&logoColor=white" alt="21 articles on daily.dev" />
+  <img src="https://img.shields.io/badge/GitHub-32_repositories-181717?style=flat-square&logo=github&logoColor=white" alt="32 GitHub repositories" />
+  <img src="https://img.shields.io/badge/DevRox-30_guides_%26_articles-7C3AED?style=flat-square&logo=rocket&logoColor=white" alt="30 DevRox guides and articles" />
 </div>
 
 ---
@@ -265,6 +276,12 @@ I write daily on [daily.dev](https://daily.dev/abdullahasim1) about AWS, Claude,
 - **"The 4-File System That Makes Claude Code 10× Smarter"** — published on daily.dev; the file system I use to give Claude Code persistent project memory
 - More articles & project write-ups on my [portfolio blog →](https://abdullah-asim-dev.vercel.app)
 
+**Latest from the [DevRox blog](https://thedevrox.com/blog):**
+
+- [AI Automation for Healthcare Clinics: Fewer No-Shows, Answered Phones, Less Paperwork](https://thedevrox.com/blog/ai-automation-for-healthcare-clinics)
+- [AI Automation for Restaurants: Reservations, Orders and Reviews That Run Themselves](https://thedevrox.com/blog/ai-automation-for-restaurants)
+- [Best AI Automation Tools for Small Businesses in 2026: 12 Tools Compared by Price and Fit](https://thedevrox.com/blog/best-ai-automation-tools-for-small-businesses)
+
 ---
 
 ### 🖥️ My Setup
@@ -275,6 +292,27 @@ I write daily on [daily.dev](https://daily.dev/abdullahasim1) about AWS, Claude,
     <img src="./assets/setup.svg" alt="My development setup: machine, OS, editor, terminal, keyboard, mouse, display and fuel of choice" />
   </picture>
 </div>
+
+---
+
+### 🤝 Work With Me
+
+I help businesses ship AI that pays for itself — through [DevRox](https://thedevrox.com) for agency engagements, or directly for the right full-time role.
+
+- **AI agents & chatbots** — Bedrock/Claude-powered assistants with tool use and RAG over your documents
+- **Voice AI** — phone answering, booking and lead qualification that hands over to humans cleanly
+- **Workflow automation** — n8n / Make / GoHighLevel pipelines for leads, CRM and operations
+- **Full-stack products** — Next.js + TypeScript apps from MVP to production
+
+<div align="center">
+  <a href="https://calendly.com/createfbid350/30min"><img src="https://img.shields.io/badge/Book_a_30--min_call-Calendly-006BFF?style=for-the-badge&logo=calendly&logoColor=white" alt="Book a 30-minute call on Calendly" /></a>
+</div>
+
+### 💬 What a Teammate Says
+
+> "I had the pleasure of working with Abdullah on several projects, including Vaultify, Four AI, WordPress development, and AWS serverless applications using Lambda. Throughout our collaboration, he demonstrated strong technical skills, a problem-solving mindset, and a genuine passion for building innovative solutions."
+>
+> — **Saif Ur Rahman**, AI Cloud Engineer at ExpertsCloud · Founder @ DevRox ([LinkedIn recommendation](https://www.linkedin.com/in/abdullahasim1), October 2026)
 
 ---
 
